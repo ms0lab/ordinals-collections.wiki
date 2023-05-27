@@ -18,7 +18,7 @@ https://github.com/ordinals-wallet/ordinals-collections
 作成するには、README にも記載されていますが、[こちら](https://ordinals-metadata-composer.vercel.app/) を利用すると後々のエラーを防げますよ。
 
 # 申請登録
-こちらは genta さんという方が先行でドキュメントをまとめてくれているので、こちらを参考にして頂いた方が早いです。
+こちらは [genta_ikikata](https://twitter.com/genta_ikikata) さんという方が先行でドキュメントをまとめてくれているので、こちらを参考にして頂いた方が早いです。
 
 https://note.com/genta_ikikata/n/ncd99e0abb58b
 
